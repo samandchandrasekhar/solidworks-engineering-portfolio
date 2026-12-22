@@ -33,13 +33,6 @@ Features and techniques
 Project Files
 
 File	Description
-Problem_001.SLDPRT	Native SOLIDWORKS part file
-Problem_001.SLDDRW	Editable engineering drawing
-preview.png	Model preview image
-drawing.pdf	Exported engineering drawing
 
-
-
-⸻
-
-SOLIDWORKS Engineering Portfolio · Continuous Learning & Practice
+![question statement](drawing.pdf)	
+![Native SOLIDWORKS part file](Problem_001.SLDPRT)	
