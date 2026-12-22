@@ -5,6 +5,7 @@ CSWA Preparation | Part Modelling | Mechanical CAD
 
 
 **Model Preview**
+
 Isometric view of the 3D CAD model.
 ![Solidworks Model Preview](preview.PNG)
 ⸻
