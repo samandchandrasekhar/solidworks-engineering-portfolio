@@ -1,47 +1,59 @@
-# SOLIDWORKS Practice Problem 001
+SOLIDWORKS Practice Problem 001
 
-## Exercise Information
+CSWA Preparation | Part Modelling | Mechanical CAD
 
-| Attribute | Details |
-|---|---|
-| Source | Official SOLIDWORKS Practice Problems (Practice Problem 1.1) |
-| Certification Track | CSWA |
-| Problem Number | 001 |
-| Difficulty | Easy |
-| Duration | 5 min |
-| Units | MMGS |
-| Status | Not Started |
+⸻
 
-## Objective
+Model Preview
 
-Create a symmetric, fully-defined 3D part from a basic sketch and extrusion. The part consists of a stepped rectangular block (60 mm wide × 28 mm deep × 75 mm tall overall) with a Ø12 mm through-hole positioned 16 mm from the bottom and 16 mm from the right edge. The origin is located at the bottom-left-front corner (indicated in red). All sketches are fully-defined, and the part is symmetric.
+Isometric view of the 3D CAD model.
 
-## Modelling Approach
+⸻
 
-* **Sketch:** Lines, Rectangles, Circles — fully-defined sketches on appropriate planes.
-* **Extrude / Revolve:** Extrude Boss for the main stepped body and the base block.
-* **Cut features:** Ø12 mm through-hole (Extruded Cut / Hole Wizard) at 16 mm from bottom and 16 mm from right edge.
-* **Fillets / Chamfers:** None specified.
-* **Other features:** Ensure symmetry about the mid-plane; verify origin placement at the red indicator.
+Exercise Overview
 
-## SOLIDWORKS Features Practised
+Detail	Information
+Exercise Source	Official SOLIDWORKS Practice Problems
+Certification Track	CSWA
+Problem Number	001
+Software	SOLIDWORKS
+Status	In Progress
 
-* To be updated after completing the exercise.
+Modelling Process
 
-## Files
+This section documents the approach used to develop the 3D model.
 
-* `Problem_001.SLDPRT` — Native SOLIDWORKS part file.
-* `preview.png` — Screenshot of the completed model.
-* `drawing.pdf` — Engineering drawing (Practice Problem 1.1).
+Features and techniques
 
-## Key Learnings
+* Sketching and geometric constraints
+* Base feature creation
+* Additional modelling operations
+* Final geometry refinement
 
-What did I learn from this exercise? Which features or techniques were challenging?
+Update this section with the exact features used in your model.
 
-## Reflection
+Engineering Drawing
 
-What would I improve if I modelled this component again?
+The engineering drawing provides the 2D representation of the component, including its principal views and dimensions.
 
----
+View Engineering Drawing (PDF)
 
-*Part of my ongoing SOLIDWORKS and CSWA preparation journey.*
+Project Files
+
+File	Description
+Problem_001.SLDPRT	Native SOLIDWORKS part file
+Problem_001.SLDDRW	Editable engineering drawing
+preview.png	Model preview image
+drawing.pdf	Exported engineering drawing
+
+Learning Notes
+
+Key concepts practised: To be updated.
+
+Challenges encountered: To be updated.
+
+What I learned: To be updated.
+
+⸻
+
+SOLIDWORKS Engineering Portfolio · Continuous Learning & Practice
